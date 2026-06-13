@@ -1,0 +1,41 @@
+.textPreset-1 {
+  font-size: 1.5rem; /* 24px */
+  line-height: 140%;
+  letter-spacing: 0.0156rem; /* 0.25px */
+  font-weight: 900;
+}
+
+.textPreset-2 {
+  font-size: 1.5rem; /* 24px */
+  line-height: 140%;
+  letter-spacing: 0.0156rem; /* 0.25px */
+  font-weight: 200;
+}
+
+@media (min-width: 768px) {
+  .textPreset-1,
+  .textPreset-2 {
+    font-size: 2.25rem; /* 36px */
+  }
+}
+
+.textPreset-3 {
+  font-size: 1.25rem; /* 20px */
+  line-height: 135%;
+  letter-spacing: 0px;
+  font-weight: 800;
+}
+
+.textPreset-4 {
+  font-size: 0.9375rem; /* 15px */
+  line-height: 140%;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.textPreset-5 {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 160%;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
